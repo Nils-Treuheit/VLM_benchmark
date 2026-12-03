@@ -216,7 +216,7 @@ def run_inference(args: argparse.Namespace) -> int:
     release_local(root)
     os.environ["HF_HUB_OFFLINE"] = "1"
     os.environ["TRANSFORMERS_OFFLINE"] = "1"
-    os.environ["HF_HOME"] = "/mnt/HDD1/unsloth_and_huggingface_models/huggingface"
+    os.environ["HF_HOME"] = "/mnt/HDD1/unsloth_and_hugging_face_models/huggingface"
     sys.path.insert(0, str(root / "grounding_Bench"))
     sys.path.insert(0, str(root / "general_transformers_Bench"))
     import torch
